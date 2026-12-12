@@ -3,7 +3,7 @@ module github.com/peczenyj/foo
 go 1.27
 
 require (
-	github.com/getkin/kin-openapi v0.153.0
+	github.com/getkin/kin-openapi v0.154.0
 	github.com/stretchr/testify v1.12.1
 )
 
