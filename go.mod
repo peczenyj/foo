@@ -1,4 +1,4 @@
-module github.com/peczenyj/foo
+module example/foo
 
 go 1.27
 

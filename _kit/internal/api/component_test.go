@@ -11,9 +11,9 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/peczenyj/foo/internal/api"
-	"github.com/peczenyj/foo/internal/foo"
-	"github.com/peczenyj/foo/internal/problem"
+	"example/foo/internal/api"
+	"example/foo/internal/foo"
+	"example/foo/internal/problem"
 )
 
 // TestAPI_component tests the API as a component: the real Fooer behind a

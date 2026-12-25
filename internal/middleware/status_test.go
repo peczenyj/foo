@@ -14,7 +14,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/peczenyj/foo/internal/middleware"
+	"example/foo/internal/middleware"
 )
 
 // onlyReader hides every method of its Reader but Read: io.Copy calls a

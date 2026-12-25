@@ -7,7 +7,7 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/peczenyj/foo/internal/middleware"
+	"example/foo/internal/middleware"
 )
 
 func TestChain_runs_the_first_middleware_outermost(t *testing.T) {

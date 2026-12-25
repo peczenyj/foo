@@ -10,8 +10,8 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/peczenyj/foo/internal/metrics"
-	"github.com/peczenyj/foo/internal/middleware"
+	"example/foo/internal/metrics"
+	"example/foo/internal/middleware"
 )
 
 // observation is one ObserveRequest call.

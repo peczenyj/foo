@@ -19,9 +19,9 @@ import (
 	"github.com/stretchr/testify/mock"
 	"github.com/stretchr/testify/require"
 
-	"github.com/peczenyj/foo/internal/api"
-	"github.com/peczenyj/foo/internal/foo"
-	foomock "github.com/peczenyj/foo/mocks/github.com/peczenyj/foo/foo"
+	"example/foo/internal/api"
+	"example/foo/internal/foo"
+	foomock "example/foo/mocks/example/foo/foo"
 )
 
 // specPath is the OpenAPI spec, the contract clients generate code from.

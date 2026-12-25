@@ -72,7 +72,7 @@ formatters:
       # Only for a module path without a dot in its first element (module
       # widget): gofumpt would take its imports for the standard library.
       # make rename sets it; empty otherwise.
-      module-path: ""
+      module-path: "example/foo"
     gci:
       sections:
         - standard

@@ -15,12 +15,12 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/peczenyj/foo/internal/admin"
-	"github.com/peczenyj/foo/internal/api"
-	"github.com/peczenyj/foo/internal/config"
-	"github.com/peczenyj/foo/internal/foo"
-	"github.com/peczenyj/foo/internal/metrics"
-	"github.com/peczenyj/foo/internal/middleware"
+	"example/foo/internal/admin"
+	"example/foo/internal/api"
+	"example/foo/internal/config"
+	"example/foo/internal/foo"
+	"example/foo/internal/metrics"
+	"example/foo/internal/middleware"
 )
 
 const (

@@ -8,7 +8,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/peczenyj/foo/internal/metrics"
+	"example/foo/internal/metrics"
 )
 
 func TestExpvar_counts_and_sums_by_route_and_status(t *testing.T) {

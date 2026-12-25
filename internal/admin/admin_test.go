@@ -10,7 +10,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/peczenyj/foo/internal/admin"
+	"example/foo/internal/admin"
 )
 
 func TestAdmin(t *testing.T) {

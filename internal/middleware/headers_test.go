@@ -8,7 +8,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/peczenyj/foo/internal/middleware"
+	"example/foo/internal/middleware"
 )
 
 func TestHeaders_sets_each_header_before_the_handler(t *testing.T) {

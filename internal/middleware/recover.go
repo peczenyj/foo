@@ -6,7 +6,7 @@ import (
 	"net/http"
 	"runtime/debug"
 
-	"github.com/peczenyj/foo/internal/problem"
+	"example/foo/internal/problem"
 )
 
 // Recover answers a panicking handler with a 500 problem response

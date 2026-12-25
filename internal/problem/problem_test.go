@@ -10,7 +10,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/peczenyj/foo/internal/problem"
+	"example/foo/internal/problem"
 )
 
 func TestWrite_answers_problem_details(t *testing.T) {

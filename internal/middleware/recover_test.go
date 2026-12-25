@@ -13,8 +13,8 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/peczenyj/foo/internal/middleware"
-	"github.com/peczenyj/foo/internal/problem"
+	"example/foo/internal/middleware"
+	"example/foo/internal/problem"
 )
 
 // newPanicMux returns a mux whose handlers panic in the ways Recover handles.

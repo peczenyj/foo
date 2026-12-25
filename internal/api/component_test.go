@@ -12,10 +12,10 @@ import (
 	"github.com/stretchr/testify/mock"
 	"github.com/stretchr/testify/require"
 
-	"github.com/peczenyj/foo/internal/api"
-	"github.com/peczenyj/foo/internal/foo"
-	"github.com/peczenyj/foo/internal/problem"
-	foomock "github.com/peczenyj/foo/mocks/github.com/peczenyj/foo/foo"
+	"example/foo/internal/api"
+	"example/foo/internal/foo"
+	"example/foo/internal/problem"
+	foomock "example/foo/mocks/example/foo/foo"
 )
 
 // TestAPI_component tests the API as a component: the real Fooer behind a

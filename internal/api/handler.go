@@ -7,7 +7,7 @@ import (
 	"log/slog"
 	"net/http"
 
-	"github.com/peczenyj/foo/internal/foo"
+	"example/foo/internal/foo"
 )
 
 // API is an http.Handler: the build fails if it stops being one.

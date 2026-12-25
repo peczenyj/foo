@@ -4,7 +4,7 @@ import (
 	"context"
 	"sync/atomic"
 
-	"github.com/peczenyj/foo/internal/foo"
+	"example/foo/internal/foo"
 )
 
 // The build fails if fakeFooer stops implementing foo.Fooer.

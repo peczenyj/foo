@@ -10,9 +10,9 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/peczenyj/foo/internal/api"
-	"github.com/peczenyj/foo/internal/foo"
-	"github.com/peczenyj/foo/internal/problem"
+	"example/foo/internal/api"
+	"example/foo/internal/foo"
+	"example/foo/internal/problem"
 )
 
 const (
