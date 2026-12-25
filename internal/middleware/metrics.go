@@ -5,7 +5,7 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/peczenyj/foo/internal/metrics"
+	"example/foo/internal/metrics"
 )
 
 // Metrics records every request with each of recorders: its route, status

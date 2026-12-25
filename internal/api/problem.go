@@ -5,8 +5,8 @@ import (
 	"log/slog"
 	"net/http"
 
-	"github.com/peczenyj/foo/internal/foo"
-	"github.com/peczenyj/foo/internal/problem"
+	"example/foo/internal/foo"
+	"example/foo/internal/problem"
 )
 
 // problemFor maps an error to the status and detail of its problem response.

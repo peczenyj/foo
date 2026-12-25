@@ -13,7 +13,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/peczenyj/foo/internal/config"
+	"example/foo/internal/config"
 )
 
 func env(vars map[string]string) func(string) string {

@@ -12,7 +12,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/peczenyj/foo/internal/config"
+	"example/foo/internal/config"
 )
 
 // env returns a getenv function reading from vars.
